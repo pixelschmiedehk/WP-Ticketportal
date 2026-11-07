@@ -139,14 +139,14 @@ class PS_Ticket_Settings {
                 ],
             ],
             [
-                'title' => 'Agentur-Zentrale',
+                'title' => 'Zore',
                 'id'    => 'zentrale',
                 'fields' => [
                     [
                         'id'          => 'ps_ticket_zentrale_secret',
-                        'label'       => 'Schlüssel für die Agentur-Zentrale',
+                        'label'       => 'Schlüssel für Zore',
                         'type'        => 'password',
-                        'description' => 'Derselbe Wert wie TICKET_PORTAL_SECRET in der .env der Zentrale. Dann trägt jede Ticket-Mail eine unterschriebene Kennung, und die Zentrale legt daraus automatisch ein Ticket an. Leer = nur Mail.',
+                        'description' => 'Derselbe Schlüssel wie in Zore unter Einstellungen → Verbindungen → Ticketportal. Dann trägt jede Ticket-Mail eine unterschriebene Kennung, und Zore legt daraus automatisch ein Ticket an. Leer = nur Mail.',
                         'placeholder' => '',
                         'sanitize'    => 'sanitize_text_field',
                     ],
